@@ -1,0 +1,27 @@
+{
+  "name": "シドウケイカ｜生徒指導の経過記録",
+  "short_name": "シドウケイカ",
+  "description": "事案（例：休み時間のトラブル、欠席が続く、SNSのこと）ごとに、かかわる生徒・分類・状態（対応中／見守り／終結）を決めて、経過を記録：日時・対応した人・相手（本人・保護者・相手の生徒・関係の先生・SC・管理職）・方法（面談・電話・家庭訪問・",
+  "id": "/shidou-keika/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#475569",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
